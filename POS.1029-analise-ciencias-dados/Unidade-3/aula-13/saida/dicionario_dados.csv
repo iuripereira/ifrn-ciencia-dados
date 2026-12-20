@@ -1,0 +1,16 @@
+coluna,tipo,faltantes,descrição
+cidade,str,0,cidade do imóvel
+area_m2,int64,0,área (m²)
+quartos,int64,0,quartos
+banheiros,int64,0,banheiros
+vagas,int64,0,vagas de garagem
+andar,float64,2365,andar (NaN = não informado ou > 50)
+aceita_animal,int64,0,aceita animal (1 = sim)
+mobiliado,int64,0,mobiliado (1 = sim)
+condominio,int64,0,condomínio mensal (R$)
+aluguel,int64,0,aluguel mensal (R$)
+iptu,int64,0,IPTU mensal (R$)
+seguro_incendio,int64,0,seguro incêndio (R$)
+total,int64,0,custo total recalculado (R$)
+aluguel_m2,float64,0,aluguel por m² (R$/m²) — derivado
+peso_aluguel_no_total,float64,0,proporção do aluguel no total — derivado

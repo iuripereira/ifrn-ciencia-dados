@@ -21,3 +21,6 @@ build/
 
 # Config MCP por disciplina (pode ter credencial)
 .mcp.json
+
+# POS.1029: coletas brutas do AVA/Moodle (HTML, PDFs, ZIPs) e cache de conversão — regeradas, não versionadas
+POS.1029-analise-ciencias-dados/raw-data/
